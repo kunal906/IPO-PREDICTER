@@ -1,0 +1,241 @@
+{
+  "version": "1.0",
+  "name": "IPO Insight UI Structure",
+  "description": "Neutral responsive UI structure for IPO Insight. Placeholder data only; final visual styling pending Figma reference.",
+  "children": [
+    {
+      "type": "frame",
+      "id": "desktop-dashboard",
+      "name": "Desktop / Dashboard",
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 1200,
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        { "type": "ref", "id": "dashboard-navbar", "name": "Navbar" },
+        { "type": "text", "id": "dashboard-hero", "name": "Hero / Product Introduction", "content": "IPO Insight\nFind the IPO. Estimate the Odds. Understand the Potential.", "placeholder": true },
+        { "type": "frame", "id": "dashboard-overview", "name": "Market Overview / Summary Cards", "layout": "horizontal", "gap": 16, "children": [
+          { "type": "ref", "id": "summary-live", "name": "Summary Card / Live IPOs" },
+          { "type": "ref", "id": "summary-open", "name": "Summary Card / Open IPOs" },
+          { "type": "ref", "id": "summary-upcoming", "name": "Summary Card / Upcoming IPOs" },
+          { "type": "ref", "id": "summary-chance", "name": "Summary Card / High Chance IPOs" }
+        ] },
+        { "type": "frame", "id": "dashboard-featured", "name": "Featured / Recommended IPOs", "layout": "horizontal", "gap": 24, "children": [
+          { "type": "ref", "id": "ipo-card-featured-a", "name": "IPO Card / Placeholder A" },
+          { "type": "ref", "id": "ipo-card-featured-b", "name": "IPO Card / Placeholder B" }
+        ] },
+        { "type": "frame", "id": "dashboard-activity", "name": "Recent IPO Activity", "layout": "vertical", "gap": 12, "children": [
+          { "type": "text", "id": "activity-placeholder", "name": "Activity Placeholder", "content": "PLACEHOLDER DATA | IPO activity event | Timestamp pending", "placeholder": true }
+        ] },
+        { "type": "ref", "id": "dashboard-disclaimer", "name": "Disclaimer Box" },
+        { "type": "ref", "id": "dashboard-footer", "name": "Footer" }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "desktop-live-ipos",
+      "name": "Desktop / Live IPOs",
+      "x": 1520,
+      "y": 0,
+      "width": 1440,
+      "height": 1200,
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 32,
+      "children": [
+        { "type": "ref", "id": "live-navbar", "name": "Navbar" },
+        { "type": "text", "id": "live-title", "name": "Page Title", "content": "Live IPOs", "placeholder": true },
+        { "type": "ref", "id": "live-search", "name": "Search Bar" },
+        { "type": "frame", "id": "live-filters", "name": "Filter Toolbar", "layout": "horizontal", "gap": 8, "children": [
+          { "type": "ref", "id": "filter-all", "name": "Filter / All" },
+          { "type": "ref", "id": "filter-mainboard", "name": "Filter / Mainboard" },
+          { "type": "ref", "id": "filter-sme", "name": "Filter / SME" },
+          { "type": "ref", "id": "filter-open", "name": "Filter / Open" },
+          { "type": "ref", "id": "filter-upcoming", "name": "Filter / Upcoming" },
+          { "type": "ref", "id": "filter-closing", "name": "Filter / Closing Soon" },
+          { "type": "ref", "id": "sort-control", "name": "Sort Control" }
+        ] },
+        { "type": "frame", "id": "live-results", "name": "IPO Results / Reusable Card Grid", "layout": "horizontal", "gap": 24, "children": [
+          { "type": "ref", "id": "ipo-card-live-a", "name": "IPO Card / Placeholder A" },
+          { "type": "ref", "id": "ipo-card-live-b", "name": "IPO Card / Placeholder B" },
+          { "type": "ref", "id": "ipo-card-live-c", "name": "IPO Card / Placeholder C" }
+        ] },
+        { "type": "ref", "id": "live-empty-state", "name": "Empty or Unavailable State" },
+        { "type": "ref", "id": "live-footer", "name": "Footer" }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "desktop-ipo-details",
+      "name": "Desktop / IPO Details",
+      "x": 3040,
+      "y": 0,
+      "width": 1440,
+      "height": 1500,
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 32,
+      "children": [
+        { "type": "ref", "id": "detail-navbar", "name": "Navbar" },
+        { "type": "text", "id": "detail-header", "name": "IPO Header", "content": "Company Name Placeholder | SYMBOL | IPO status | IPO type", "placeholder": true },
+        { "type": "frame", "id": "detail-key-stats", "name": "Key Offering Stats", "layout": "horizontal", "gap": 16, "children": [
+          { "type": "ref", "id": "detail-price", "name": "Metric / Price Band" },
+          { "type": "ref", "id": "detail-lot", "name": "Metric / Lot Size" },
+          { "type": "ref", "id": "detail-issue", "name": "Metric / Issue Size" }
+        ] },
+        { "type": "ref", "id": "detail-actions", "name": "Apply / Track IPO Action Area" },
+        { "type": "ref", "id": "detail-timeline", "name": "IPO Timeline" },
+        { "type": "frame", "id": "detail-analysis", "name": "Analysis Sections", "layout": "vertical", "gap": 20, "children": [
+          { "type": "ref", "id": "detail-gmp", "name": "GMP Analysis" },
+          { "type": "ref", "id": "detail-subscription", "name": "Subscription Breakdown" },
+          { "type": "ref", "id": "detail-probability", "name": "Allotment Probability / Visualization" },
+          { "type": "ref", "id": "detail-listing", "name": "Expected Listing / Profit / Return" },
+          { "type": "ref", "id": "detail-risk", "name": "Risk Score / Confidence" },
+          { "type": "ref", "id": "detail-dates", "name": "Important Dates" },
+          { "type": "ref", "id": "detail-registrar", "name": "Registrar Information" },
+          { "type": "ref", "id": "detail-financials", "name": "Company Financials" }
+        ] },
+        { "type": "ref", "id": "detail-disclaimer", "name": "Disclaimer Box" },
+        { "type": "ref", "id": "detail-footer", "name": "Footer" }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "desktop-calculators",
+      "name": "Desktop / Calculators",
+      "x": 4560,
+      "y": 0,
+      "width": 1440,
+      "height": 1100,
+      "layout": "horizontal",
+      "gap": 64,
+      "padding": 32,
+      "children": [
+        { "type": "frame", "id": "allotment-predictor", "name": "Desktop / Allotment Predictor", "layout": "vertical", "gap": 20, "children": [
+          { "type": "text", "id": "allotment-title", "name": "Page Title", "content": "Allotment Predictor", "placeholder": true },
+          { "type": "ref", "id": "allotment-form", "name": "Calculator Form / IPO, Category, Lots, Amount" },
+          { "type": "ref", "id": "allotment-results", "name": "Calculator Result Card / Probability" },
+          { "type": "ref", "id": "allotment-assumptions", "name": "Important Assumptions" },
+          { "type": "ref", "id": "allotment-disclaimer", "name": "Disclaimer Box" }
+        ] },
+        { "type": "frame", "id": "profit-calculator", "name": "Desktop / Profit Calculator", "layout": "vertical", "gap": 20, "children": [
+          { "type": "text", "id": "profit-title", "name": "Page Title", "content": "Profit Calculator", "placeholder": true },
+          { "type": "ref", "id": "profit-form", "name": "Calculator Form / IPO, Price, Lots, Lot Size, Listing Price" },
+          { "type": "ref", "id": "profit-results", "name": "Calculator Result Card / Investment, Value, Profit, Return" },
+          { "type": "ref", "id": "profit-disclaimer", "name": "Disclaimer Box" }
+        ] }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "desktop-calendar-watchlist",
+      "name": "Desktop / Calendar and Watchlist",
+      "x": 6080,
+      "y": 0,
+      "width": 1440,
+      "height": 1200,
+      "layout": "horizontal",
+      "gap": 64,
+      "padding": 32,
+      "children": [
+        { "type": "frame", "id": "calendar", "name": "Desktop / IPO Calendar", "layout": "vertical", "gap": 20, "children": [
+          { "type": "text", "id": "calendar-title", "name": "Page Title", "content": "IPO Calendar", "placeholder": true },
+          { "type": "ref", "id": "calendar-navigation", "name": "Calendar Date Navigation" },
+          { "type": "ref", "id": "calendar-grid", "name": "Calendar / Date Grid" },
+          { "type": "ref", "id": "calendar-upcoming", "name": "Upcoming IPO List" }
+        ] },
+        { "type": "frame", "id": "watchlist", "name": "Desktop / Watchlist", "layout": "vertical", "gap": 20, "children": [
+          { "type": "text", "id": "watchlist-title", "name": "Page Title", "content": "Watchlist", "placeholder": true },
+          { "type": "ref", "id": "watchlist-search", "name": "Search Bar" },
+          { "type": "ref", "id": "watchlist-list", "name": "Saved IPO List / Card or Table" },
+          { "type": "ref", "id": "watchlist-empty", "name": "Empty Watchlist State" }
+        ] }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "mobile-screens",
+      "name": "Mobile / Responsive Screens",
+      "x": 0,
+      "y": 1600,
+      "width": 390,
+      "height": 844,
+      "layout": "vertical",
+      "gap": 20,
+      "padding": 20,
+      "children": [
+        { "type": "text", "id": "mobile-label", "name": "Mobile Frame Label", "content": "Mobile layouts use compact navigation, stacked content, touch-friendly controls, and prominent probability/profit metrics.", "placeholder": true },
+        { "type": "ref", "id": "mobile-dashboard", "name": "Mobile / Dashboard" },
+        { "type": "ref", "id": "mobile-live", "name": "Mobile / Live IPOs" },
+        { "type": "ref", "id": "mobile-details", "name": "Mobile / IPO Details" },
+        { "type": "ref", "id": "mobile-allotment", "name": "Mobile / Allotment Predictor" },
+        { "type": "ref", "id": "mobile-profit", "name": "Mobile / Profit Calculator" },
+        { "type": "ref", "id": "mobile-calendar", "name": "Mobile / IPO Calendar" },
+        { "type": "ref", "id": "mobile-watchlist", "name": "Mobile / Watchlist" }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "component-library",
+      "name": "Component Library / Neutral Structure",
+      "x": 500,
+      "y": 1600,
+      "width": 1200,
+      "height": 1300,
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 32,
+      "children": [
+        { "type": "text", "id": "library-title", "name": "Component Library Title", "content": "IPO Insight Components", "placeholder": true },
+        { "type": "frame", "id": "library-navigation", "name": "Navigation Components", "layout": "horizontal", "gap": 16, "children": [
+          { "type": "ref", "id": "component-navbar", "name": "Navbar" },
+          { "type": "ref", "id": "component-footer", "name": "Footer" },
+          { "type": "ref", "id": "component-search", "name": "Search Bar" }
+        ] },
+        { "type": "frame", "id": "library-controls", "name": "Control Components", "layout": "horizontal", "gap": 16, "children": [
+          { "type": "ref", "id": "component-primary", "name": "Primary Button" },
+          { "type": "ref", "id": "component-secondary", "name": "Secondary Button" },
+          { "type": "ref", "id": "component-input", "name": "Input Field" },
+          { "type": "ref", "id": "component-dropdown", "name": "Dropdown" },
+          { "type": "ref", "id": "component-filter", "name": "Filter Button" }
+        ] },
+        { "type": "frame", "id": "library-ipo", "name": "IPO Components", "layout": "horizontal", "gap": 16, "children": [
+          { "type": "ref", "id": "component-ipo-card", "name": "IPO Card" },
+          { "type": "ref", "id": "component-status", "name": "IPO Status Badge" },
+          { "type": "ref", "id": "component-probability", "name": "Probability Indicator" },
+          { "type": "ref", "id": "component-subscription", "name": "Subscription Metric" },
+          { "type": "ref", "id": "component-gmp", "name": "GMP Metric" },
+          { "type": "ref", "id": "component-risk", "name": "Risk Indicator" }
+        ] },
+        { "type": "frame", "id": "library-analysis", "name": "Analysis Components", "layout": "horizontal", "gap": 16, "children": [
+          { "type": "ref", "id": "component-timeline", "name": "Timeline" },
+          { "type": "ref", "id": "component-result", "name": "Calculator Result Card" },
+          { "type": "ref", "id": "component-disclaimer", "name": "Disclaimer Box" },
+          { "type": "ref", "id": "component-source", "name": "Source Freshness Label" }
+        ] },
+        { "type": "text", "id": "library-states", "name": "Component States", "content": "States: default | hover | focus | active | disabled | loading | empty | unavailable | stale | conflict | error", "placeholder": true }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "data-contract",
+      "name": "Data Contract / Dynamic Fields",
+      "x": 1800,
+      "y": 1600,
+      "width": 900,
+      "height": 900,
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 32,
+      "children": [
+        { "type": "text", "id": "data-contract-title", "name": "Data Contract Title", "content": "Dynamic IPO Data Slots", "placeholder": true },
+        { "type": "text", "id": "data-contract-fields", "name": "Dynamic Fields", "content": "companyName | symbol | ipoType | status | priceBand | issuePrice | lotSize | issueSize | openDate | closeDate | allotmentDate | listingDate | gmp | gmpPercentage | retailSubscription | niiSubscription | qibSubscription | totalSubscription | allotmentProbability | expectedListingPrice | expectedProfit | expectedReturn | riskScore", "placeholder": true },
+        { "type": "text", "id": "data-contract-metadata", "name": "Metadata Fields", "content": "source | sourceUrl | timestamp | freshness | confidence | isDemo | availabilityMessage", "placeholder": true },
+        { "type": "text", "id": "data-contract-rule", "name": "Data Integrity Rule", "content": "Unknown values remain unavailable. Never substitute zero, sample numbers, or fabricated live data.", "placeholder": true }
+      ]
+    }
+  ]
+}
